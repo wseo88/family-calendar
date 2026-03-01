@@ -1,0 +1,101 @@
+# --- Node / Next.js ---
+
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Production build
+dist/
+build/
+
+# Debug / profiling
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Local env files (keep examples)
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# Vercel / deployment
+.vercel/
+.now/
+
+# Turborepo / build cache
+.turbo/
+
+
+# --- Python tooling (pyproject.toml) ---
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+.envrc
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+htmlcov/
+
+# Type checking / tooling caches
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+
+# --- IDE / OS / Editor ---
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JetBrains
+.idea/
+*.iml
+
+# Others
+*.swp
+*.swo
+*.orig
