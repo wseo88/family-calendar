@@ -99,3 +99,6 @@ htmlcov/
 *.swp
 *.swo
 *.orig
+
+# Cursor
+.cursor/
